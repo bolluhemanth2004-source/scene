@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Serenity Scape",
+  "description": "An AI-powered meditative sanctuary that generates peaceful scenes, high-quality videos, and ambient audio based on your descriptive prompts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
